@@ -1,0 +1,17 @@
+# STARTER LIST ONLY. Records whose query/answer mention these are dropped from training data.
+# TODO(you): complete and verify against the Central Insecticides Board & Registration Committee
+# (CIB&RC) lists of banned / restricted pesticides at https://ppqs.gov.in or cibrc.nic.in,
+# and record the download date in DATA_SOURCES.md. Lower-case, one per line.
+endosulfan
+methyl parathion
+aldrin
+chlordane
+heptachlor
+lindane
+phosphamidon
+monocrotophos
+ddt
+dieldrin
+dichlorvos
+benzene hexachloride
+bhc

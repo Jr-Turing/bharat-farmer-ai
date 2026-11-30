@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+indic-transliteration
+# GPU / Colab only:
+# transformers peft trl bitsandbytes datasets accelerate
+# offline demo: llama-cpp-python

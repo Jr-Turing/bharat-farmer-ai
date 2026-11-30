@@ -1,0 +1,6 @@
+data/raw/
+data/*.parquet
+__pycache__/
+*.gguf
+outputs/
+.ipynb_checkpoints/
