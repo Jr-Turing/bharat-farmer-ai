@@ -1,7 +1,3 @@
-# Offline Small Language Model (SLM) — Indian Agriculture Advisory
-
-Google Colab–ready implementation for the Promact Infotech AI Engineer Trainee (SLM – Agriculture & Indian Languages) shortlisting assignment.
-=======
 # Bharat Farmer AI — Offline Small Language Model for Indian Agriculture
 
 An offline, 4-bit quantised Small Language Model (`Qwen/Qwen2.5-1.5B-Instruct` fine-tuned with QLoRA and exported to GGUF `Q4_K_M`, **940.37 MB**) built for Indian farm advisory across **Hindi, Gujarati, Marathi, and Roman-script mixed language** (Hinglish / Roman Gujarati / Roman Marathi).
@@ -21,7 +17,6 @@ Built for the **Promact Infotech — AI Engineer Trainee (SLM: Agriculture & Ind
 ## Repository Structure
 
 ```text
-<<<<<<< HEAD
 slm-agriculture-colab/
 ├── SLM_Agriculture_Colab.ipynb   # Step-by-step Google Colab notebook (run cells 0 -> 6)
 ├── demo.py                       # Offline CPU CLI demo (4-bit GGUF)
@@ -51,8 +46,6 @@ slm-agriculture-colab/
 4. Open `SLM_Agriculture_Colab.ipynb` in Google Colab, set **Runtime → Change runtime type → T4 GPU**, and run cells 0 through 6 in order.
 
 ## AI Coding Tools Disclosure (Section 5 Honesty Rule)
-- Document clearly which files/functions you drafted with AI assistance and verify you can explain every line in the technical interview.
-=======
 ```text
 bharat-farmer-ai/
 ├── bharat_farmer_ai_v2_kaggle.ipynb   # End-to-end Kaggle T4 notebook (Steps 0 -> 6)
