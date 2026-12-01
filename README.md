@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Offline Small Language Model (SLM) — Indian Agriculture Advisory
 
 Google Colab–ready implementation for the Promact Infotech AI Engineer Trainee (SLM – Agriculture & Indian Languages) shortlisting assignment.
@@ -17,7 +16,7 @@ Built for the **Promact Infotech — AI Engineer Trainee (SLM: Agriculture & Ind
 
 - **Task 1 — Farmer Query Parser:** Converts noisy, unpunctuated native-script or Roman-script queries into strict JSON with canonical English `crop`, `query_category` (9 classes), and `specific_entity`.
 - **Task 2 — Source-Grounded Advisory:** Answers in 80 words or fewer in the farmer's language using only the provided reference snippet, abstains ("I don't know") when unsupported or mismatched, refuses unsafe/out-of-scope requests, and includes a Krishi Vigyan Kendra (KVK) / Kisan Call Centre (`1800-180-1551`) helpline pointer inside every advisory answer.
->>>>>>> 636a117453416b9acc904f03e04f4b699b0a41f9
+
 
 ## Repository Structure
 
@@ -146,4 +145,3 @@ python src/04_evaluate.py --test_jsonl data/test_100.jsonl --preds_jsonl outputs
 ## AI Tool Disclosure
 
 AI assistance (Gemini) was used to scaffold the Python scripts, Kaggle notebook, test-set structure, and documentation. All data inspection, cleaning, iterative debugging (v1 → v2), training, GGUF quantisation, and 100-item evaluation runs were executed and verified on Kaggle by the author, who can explain every line of code.
->>>>>>> 636a117453416b9acc904f03e04f4b699b0a41f9
