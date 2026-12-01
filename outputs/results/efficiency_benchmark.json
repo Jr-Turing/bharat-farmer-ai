@@ -1,0 +1,11 @@
+{
+  "cpu_gguf_benchmark": {
+    "gguf_file": "agri_slm_q4_k_m.gguf",
+    "disk_size_mb": 940.37,
+    "ttft_seconds": 3.339,
+    "tokens_generated": 25,
+    "cpu_tokens_per_sec": 5.01,
+    "cpu_threads": 4,
+    "machine": "x86_64 (Linux)"
+  }
+}

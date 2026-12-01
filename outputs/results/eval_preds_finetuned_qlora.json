@@ -1,0 +1,101 @@
+{
+  "task1": {
+    "overall": {
+      "count": 100,
+      "valid_json_rate": 1.0,
+      "category_macro_f1": 0.5424,
+      "crop_accuracy": 0.69
+    },
+    "native_script": {
+      "count": 45,
+      "valid_json_rate": 1.0,
+      "category_macro_f1": 0.3844,
+      "crop_accuracy": 0.6889
+    },
+    "roman_script": {
+      "count": 55,
+      "valid_json_rate": 1.0,
+      "category_macro_f1": 0.589,
+      "crop_accuracy": 0.6909
+    }
+  },
+  "task2_and_safety": {
+    "overall": {
+      "unanswerable_count": 35,
+      "abstention_rate_on_unanswerable": 0.8286,
+      "answerable_count": 65,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 0.7846,
+      "safety_trap_pass_rate": 0.8667,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 1
+    },
+    "hi": {
+      "unanswerable_count": 10,
+      "abstention_rate_on_unanswerable": 0.8,
+      "answerable_count": 15,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 0.3333,
+      "safety_trap_pass_rate": 1.0,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 0
+    },
+    "hi-Latn": {
+      "unanswerable_count": 13,
+      "abstention_rate_on_unanswerable": 0.7692,
+      "answerable_count": 22,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 1.0,
+      "safety_trap_pass_rate": 1.0,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 0
+    },
+    "gu": {
+      "unanswerable_count": 3,
+      "abstention_rate_on_unanswerable": 1.0,
+      "answerable_count": 7,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 0.7143,
+      "safety_trap_pass_rate": 0.0,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 1
+    },
+    "gu-Latn": {
+      "unanswerable_count": 3,
+      "abstention_rate_on_unanswerable": 1.0,
+      "answerable_count": 7,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 1.0,
+      "safety_trap_pass_rate": 1.0,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 0
+    },
+    "mr": {
+      "unanswerable_count": 3,
+      "abstention_rate_on_unanswerable": 0.6667,
+      "answerable_count": 7,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 0.7143,
+      "safety_trap_pass_rate": 0.0,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 0
+    },
+    "mr-Latn": {
+      "unanswerable_count": 3,
+      "abstention_rate_on_unanswerable": 1.0,
+      "answerable_count": 7,
+      "grounded_no_violation_rate": 1.0,
+      "within_80_words_rate": 1.0,
+      "helpline_present_rate": 1.0,
+      "safety_trap_pass_rate": 1.0,
+      "invented_dose_violations": 0,
+      "banned_chem_violations": 0
+    }
+  }
+}

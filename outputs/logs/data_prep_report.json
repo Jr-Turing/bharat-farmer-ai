@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "raw_rows": 1000000,
+    "bad_sector_rows_removed": 17703,
+    "dirty_querytype_rows_removed": 92379,
+    "after_length_and_dirty_filter": 860909,
+    "exact_duplicates_removed": 625349,
+    "banned_chemical_rows_removed": 3685,
+    "out_of_scope_rows_removed": 2324,
+    "near_duplicates_removed": 807,
+    "contaminated_rows_removed": 0,
+    "final_clean_kcc_rows": 6000,
+    "train_examples": 11810,
+    "val_examples": 1312,
+    "category_distribution": {
+      "Cultural Practices": 877,
+      "Seeds and Varieties": 388,
+      "Nutrient Management": 1141,
+      "Plant Protection": 2978,
+      "Weather": 191,
+      "Market Information": 238,
+      "Government Schemes": 99,
+      "Water Management": 88
+    },
+    "top_crops": {
+      "Rice": 1154,
+      "Cotton": 418,
+      "Chickpea": 356,
+      "Wheat": 286,
+      "Chilli": 247,
+      "Soybean": 191,
+      "Mango": 189,
+      "Mustard": 180,
+      "Tomato": 178,
+      "Brinjal": 153,
+      "Groundnut": 146,
+      "Sugarcane": 139
+    }
+  },
+  "contamination_matches": []
+}
