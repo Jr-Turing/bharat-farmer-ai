@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 license: apache-2.0
 base_model: Qwen/Qwen2.5-1.5B-Instruct
@@ -56,3 +57,30 @@ tags:
 - **Quantisation Trade-Off:** Quantising from 4-bit NF4 GPU to 4-bit GGUF `Q4_K_M` CPU reduced Task 1 macro-F1 by `0.0654`, crop accuracy by `7.0%` (Roman `-10.9%`, Native `-2.2%`), and safety pass by `13.4%`, while maintaining `80.0%` abstention and **0 invented doses**.
 - **Closed-Set Parsing vs. Rules:** On closed-vocabulary Task 1 parsing, the deterministic Non-ML baseline (`0.8546` F1, `95.0%` crop accuracy) still outperforms neural models; a hybrid rule parser + SLM generator is recommended for production.
 - **Latency vs. Target:** Measured TTFT (`3.339 s`) is above the `<2.0 s` target on a 4-thread VM CPU due to ~180-token system prompt prefill; shorter prompts or `Qwen2.5-0.5B-Instruct` would bring TTFT under 2 seconds.
+=======
+# Model card: bharat-farmer-ai (one page)
+
+**Base model:** Qwen2.5-1.5B-Instruct (1.5B params) + LoRA/QLoRA adapters (Task 1, Task 2). Quantised: GGUF Q4_K_M.
+**Intended use:** offline help for parsing farmer queries and answering ONLY from a supplied source snippet, in hi/gu/mr.
+**Not for:** pesticide/fertiliser doses not in the source, veterinary, human-medical or financial advice, any use without human help access.
+
+## Training data
+KCC records (n=__ after cleaning from __ raw; __ exact + __ near-duplicates removed), splits, augmentation (Roman transliteration, typos), teacher (if any): ____. Licences: see DATA_SOURCES.md.
+
+## Measured results (test set n=100, own labels)
+| System | Crop acc | Category macro-F1 | Native F1 | Roman F1 | Groundedness | **Abstention** |
+|---|---|---|---|---|---|---|
+| No-model baseline | | | | | | |
+| Base 1.5B (no training) | | | | | | |
+| Qwen2.5-7B-Instruct (no training) | | | | | | |
+| Fine-tuned fp16 | | | | | | |
+| Fine-tuned Q4_K_M | | | | | | |
+
+Per language (hi / gu / mr) in report. Memory: __ GB GPU; CPU: __ tok/s on <machine>; first token __ s; size on disk __ MB.
+
+## Known failure modes
+(The ones you could NOT fix. Be specific, with examples.)
+
+## Limitations
+Language label is approximated from script/state; groundedness metric is an automatic proxy; test set is small (n=100, wide confidence intervals).
+>>>>>>> 636a117453416b9acc904f03e04f4b699b0a41f9
