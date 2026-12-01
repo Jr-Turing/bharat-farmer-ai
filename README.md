@@ -53,6 +53,7 @@ slm-agriculture-colab/
 ## AI Coding Tools Disclosure (Section 5 Honesty Rule)
 - Document clearly which files/functions you drafted with AI assistance and verify you can explain every line in the technical interview.
 =======
+```text
 bharat-farmer-ai/
 ├── bharat_farmer_ai_v2_kaggle.ipynb   # End-to-end Kaggle T4 notebook (Steps 0 -> 6)
 ├── demo.py                            # 100% offline CPU CLI demo (4-bit GGUF)
