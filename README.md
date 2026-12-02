@@ -135,7 +135,3 @@ python src/04_evaluate.py --test_jsonl data/test_100.jsonl --preds_jsonl outputs
 - **Data Cleaning:** From 1,000,000 raw KCC rows, we removed 17,703 bad-sector rows (`ANIMAL HUSBANDRY`, `9999`), 92,379 dirty numeric `QueryType` rows (`0`), 625,349 exact duplicates, 807 near-duplicates, 3,685 CIBRC banned-chemical rows, and 2,324 out-of-scope rows, with **0 train-test overlap** verified via 5-gram Jaccard.
 - **Safety Limits:** Never invents pesticide doses (`0` dose violations across both QLoRA and GGUF), filters CIBRC banned chemicals, and refuses veterinary, human medical, and personal loan advice.
 - **Honest Limitations:** The simple Non-ML baseline still beats neural models on closed-vocabulary Task 1 parsing; native Gujarati (`gu`) and Marathi (`mr`) safety traps remain weaker than Romanized queries; and 4-thread CPU TTFT (`3.339 s`) is above the `<2.0 s` target. See `MODEL_CARD.md` and the 4-page report for full error analysis.
-
-## AI Tool Disclosure
-
-AI assistance (Gemini) was used to scaffold the Python scripts, Kaggle notebook, test-set structure, and documentation. All data inspection, cleaning, iterative debugging (v1 → v2), training, GGUF quantisation, and 100-item evaluation runs were executed and verified on Kaggle by the author, who can explain every line of code.
