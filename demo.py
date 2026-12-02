@@ -1,7 +1,6 @@
-<<<<<<< HEAD
 """Offline CLI demo for the Agriculture SLM (runs on CPU via 4-bit GGUF).
 Usage:
-  python demo.py --gguf outputs/models/agri_slm_q4_k_m.gguf
+  uv run python demo.py --gguf outputs/models/agri_slm_q4_k_m.gguf
 """
 
 import argparse
@@ -59,7 +58,7 @@ def main() -> None:
             )
             dt = time.perf_counter() - t0
             print(f"\n[Grounded Answer | {dt:.2f}s]\n{res['choices'][0]['message']['content']}\n")
-=======
+
 """Offline demo (CPU). Needs only the GGUF file + llama-cpp-python. NOT tested here (no network to install it).
 
   pip install llama-cpp-python
@@ -104,7 +103,6 @@ def main():
             print(piece, end="", flush=True)
     total = time.time() - t0
     print(f"\n\n[first token {first:.2f}s | {n} tokens | {n/max(total-first,1e-9):.1f} tok/s after first]")
->>>>>>> 636a117453416b9acc904f03e04f4b699b0a41f9
 
 
 if __name__ == "__main__":
